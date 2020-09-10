@@ -1,0 +1,84 @@
+__group__,ticket,summary,component,status,resolution,type,priority,owner,modified,_time,_reporter
+Tobi 2.0,63,serialize built-in commands into XUK,CSharp,assigned,,enhancement,major,daniel-weck,2010-03-06T13:40:35Z,16:04:06Z,daniel-weck
+Tobi 2.0,75,DAISY audio import fails on Parallels virtual machine with shared network drive,CSharp,new,,defect,major,marisa-demeglio,2010-04-25T10:46:31Z,10:46:31Z,daniel-weck
+Tobi 2.0,80,write XUK schema,CSharp,new,,task,major,daniel-weck,2010-05-14T16:01:43Z,16:01:43Z,daniel-weck
+Tobi 2.0,25,Improve unit-test coverage,CSharp,assigned,,task,minor,daniel-weck,2010-03-03T16:05:30Z,21:03:38Z,daniel-weck
+Tobi 2.0,43,Audio VST plugin support,CSharp,assigned,,task,minor,daniel-weck,2010-03-03T16:05:36Z,07:30:51Z,daniel-weck
+Tobi 2.0,68,Export: extension point for other formats than DAISY 3 (ANSI/NISO Z39.86-2005-3),CSharp,new,,task,minor,avneesh-singh,2010-03-08T12:12:50Z,12:12:50Z,daniel-weck
+Tobi 2.0,69,move away from default managed directX implementation => SlimDX ? (x64 bit support),CSharp,new,,enhancement,minor,daniel-weck,2010-03-11T17:30:45Z,17:30:45Z,daniel-weck
+Tobi 2.0,71,DAISY DTBOOK import: top-level xmlns declarations are ignored,CSharp,new,,enhancement,minor,avneesh-singh,2010-03-30T00:43:57Z,10:14:48Z,daniel-weck
+Tobi 2.0,81,Cancel transaction at sub-level should rollback ancestor Composite Commands too,CSharp,new,,defect,minor,ole-holst-andersen,2010-05-21T09:52:58Z,09:52:58Z,daniel-weck
+Tobi 2.0,82,(x)HTML import preserves insignificant whitespaces !,CSharp,new,,defect,minor,daniel-weck,2010-05-23T05:32:36Z,05:32:36Z,daniel-weck
+Tobi 2.0,10,C# refactoring: Replace !EnforceSinglePCMFormat functionality with generic and media agnostic design,CSharp,assigned,,enhancement,trivial,daniel-weck,2010-03-03T16:05:45Z,15:03:23Z,ole-holst-andersen
+Tobi 2.0,39,fix bad design: XukString with static Project reference,CSharp,assigned,,enhancement,trivial,daniel-weck,2010-03-03T16:05:51Z,09:21:25Z,daniel-weck
+Tobi 2.0,56,Lazy or default instanciation in Properties should be named consistently (GetOrCreate*),CSharp,assigned,,enhancement,trivial,daniel-weck,2010-03-03T16:05:59Z,10:59:36Z,daniel-weck
+Tobi 2.0,65,Dual Cancellable Progress Reporter should not need to be derived,CSharp,new,,enhancement,trivial,daniel-weck,2010-03-11T00:05:09Z,01:58:32Z,daniel-weck
+Tobi 2.0,66,XukIn missing data (ManagedMedia) recovery strategy,CSharp,new,,enhancement,trivial,daniel-weck,2010-03-30T00:35:13Z,11:43:21Z,daniel-weck
+Tobi 2.0,67,DAISY import: preserve already-converted/resampled MP3/WAV files,CSharp,new,,task,trivial,avneesh-singh,2010-03-08T12:07:22Z,12:07:22Z,daniel-weck
+Tobi 2.0,72,Upgrade C# code to .NET 3,CSharp,new,,enhancement,trivial,daniel-weck,2010-04-06T13:31:56Z,13:31:56Z,daniel-weck
+Tobi 2.0,73,"Support INotifyPropertyChanging/Changed, [NotifyDependsOn()], and generic event handlers (payload)",CSharp,new,,enhancement,trivial,daniel-weck,2010-04-06T13:34:48Z,13:34:48Z,daniel-weck
+Tobi 2.0,79,"cleanup SVN ! Remove unused folder (xuk import export, etc.)",CSharp,new,,task,trivial,daniel-weck,2010-05-07T20:48:54Z,20:48:54Z,daniel-weck
+Tobi 2.0,78,Exported SMIL fileset should match DAISY 2.02 requirements,CSharp,closed,fixed,enhancement,minor,avneesh-singh,2010-05-06T16:32:38Z,19:50:27Z,daniel-weck
+Tobi 1.0,76,duplicate SMIL seq ID for notes in Great Painter DAISY book export,CSharp,closed,fixed,defect,major,avneesh-singh,2010-04-29T15:23:58Z,16:34:11Z,daniel-weck
+Tobi 1.0,77,"Search F3/SHIFT-F3 in sortable list view (app prefs) needs to operate on ordered list, not backend data",CSharp,closed,invalid,enhancement,trivial,daniel-weck,2010-04-28T12:28:42Z,12:27:49Z,daniel-weck
+Tobi 1.0,74,"DirectX buffer latency, playback pause/resume not perfect (too many audio samples flushed into soundcard)",CSharp,closed,worksforme,enhancement,major,avneesh-singh,2010-04-25T14:35:11Z,15:17:00Z,daniel-weck
+Tobi 1.0,64,Export: do not erase destination directory,CSharp,closed,fixed,enhancement,major,daniel-weck,2010-04-01T01:56:21Z,18:16:04Z,daniel-weck
+Tobi 1.0,50,AudioRecorder/Player caches the Device values,CSharp,closed,fixed,enhancement,major,avneesh-singh,2010-03-17T23:49:42Z,07:42:45Z,daniel-weck
+Tobi 1.0,70,"Export: XML generation, foreign namespaces => only add xmlns: attributes where needed !",CSharp,closed,fixed,enhancement,trivial,avneesh-singh,2010-03-14T09:48:15Z,17:38:06Z,daniel-weck
+,83,Error thrown while loading presentation,CSharp,new,,task,critical,ole-holst-andersen,2011-10-30T13:29:44Z,13:29:44Z,chhavi-negi
+,49,import DTBook: level/hd vs 1..6 qualified style,CSharp,closed,fixed,enhancement,minor,daniel-weck,2010-02-27T15:13:39Z,07:35:42Z,daniel-weck
+,62,trim link-backs at import time,CSharp,closed,invalid,enhancement,minor,daniel-weck,2010-02-27T15:12:10Z,04:28:29Z,daniel-weck
+,17,Audio export capabilities (beyond plain WAV/PCM),N/A,closed,fixed,task,minor,daniel-weck,2010-02-27T15:10:54Z,11:35:52Z,daniel-weck
+,11,Java refactoring: Replace !EnforceSinglePCMFormat functionality with generic and media agnostic design,Java,closed,invalid,task,trivial,daniel-weck,2010-02-27T15:10:21Z,15:05:19Z,ole-holst-andersen
+,27,Remove useless branch (new-media-factory-design-try-1),CSharp,closed,invalid,task,trivial,daniel-weck,2010-02-27T15:10:03Z,07:53:19Z,daniel-weck
+,3,Move documentation from SF.net to Wiki,N/A,closed,invalid,task,trivial,daniel-weck,2010-02-27T15:09:56Z,15:44:54Z,daniel-weck
+,60,Remove dependency on DirectX in AudioLib for MonoDevelop compile,CSharp,closed,invalid,task,trivial,daniel-weck,2010-02-27T15:07:52Z,08:08:01Z,daniel-weck
+,28,Create a public mailing-list,N/A,closed,fixed,task,minor,daniel-weck,2010-02-27T15:02:55Z,07:58:27Z,daniel-weck
+,46,Prepend license header in all source code,CSharp,closed,invalid,task,minor,daniel-weck,2010-02-27T14:58:48Z,07:28:41Z,daniel-weck
+,59,import DAISY/EPUB: preserve CSS and XSL files,CSharp,closed,fixed,task,minor,avneesh-singh,2010-02-27T14:58:08Z,22:14:34Z,daniel-weck
+,35,Performance Testing,CSharp,closed,fixed,defect,minor,daniel-weck,2010-02-27T14:57:41Z,19:59:05Z,daniel-weck
+,31,"copy(), copyProtected(), export(), exportProtected()",Java,closed,invalid,enhancement,trivial,daniel-weck,2010-02-27T14:48:33Z,07:54:20Z,daniel-weck
+,24,Create up-to-date UML class diagrams,Java,closed,invalid,enhancement,trivial,daniel-weck,2010-02-27T14:48:21Z,20:57:09Z,daniel-weck
+,37,Bring the Java code up to date with the C# implementation,Java,closed,invalid,defect,trivial,daniel-weck,2010-02-27T14:47:56Z,22:57:47Z,daniel-weck
+,1,Check SVN admin tools for migration,N/A,closed,fixed,task,blocker,ole-holst-andersen,2010-03-03T16:06:50Z,15:30:43Z,daniel-weck
+,2,Check with CVS-Dude about SVN migration from SF.net,N/A,closed,fixed,task,blocker,daniel-weck,2010-03-03T16:06:50Z,15:38:47Z,daniel-weck
+,4,C# refactoring: SDK to better match C# coding conventions,CSharp,closed,fixed,task,blocker,ole-holst-andersen,2010-02-27T14:46:26Z,14:37:18Z,ole-holst-andersen
+,5,"C# refactoring: Seal/Finalize classes: all Factories, all Managers",CSharp,closed,fixed,task,blocker,ole-holst-andersen,2010-02-27T14:46:26Z,14:46:52Z,ole-holst-andersen
+,6,"Java refactoring: Seal/Finalize classes: all Factories, all Managers",Java,closed,fixed,task,blocker,daniel-weck,2010-02-27T14:46:26Z,14:50:08Z,ole-holst-andersen
+,7,Java refactoring: Add/check XukAble static getQName() (namespace + local),Java,closed,fixed,task,blocker,daniel-weck,2010-02-27T14:46:26Z,14:54:15Z,ole-holst-andersen
+,8,C# refactoring: Change FileDataProviderFactory/Manager to DataProviderFactory/Manager,CSharp,closed,fixed,task,blocker,ole-holst-andersen,2010-02-27T14:46:26Z,14:57:39Z,ole-holst-andersen
+,9,Java refactoring: Change FileDataProviderFactory/Manager to DataProviderFactory/Manager,Java,closed,fixed,task,blocker,daniel-weck,2010-02-27T14:46:26Z,14:58:31Z,ole-holst-andersen
+,12,Syncronize Java with latest C# code updates,CSharp,closed,fixed,task,blocker,daniel-weck,2010-02-27T14:46:26Z,15:17:36Z,ole-holst-andersen
+,13,Java refactoring: IInterfaces + remove *Impl (for XUK QName issues and C# compatibility),CSharp,closed,fixed,task,blocker,daniel-weck,2010-02-27T14:46:26Z,15:19:09Z,ole-holst-andersen
+,14,C#: Create new factory design,CSharp,closed,fixed,task,blocker,ole-holst-andersen,2010-02-27T14:46:26Z,15:23:33Z,ole-holst-andersen
+,15,Java: Create new factory design,Java,closed,fixed,task,blocker,daniel-weck,2010-02-27T14:46:26Z,15:27:04Z,ole-holst-andersen
+,16,Configurable file generation in the audio backend,N/A,closed,duplicate,enhancement,major,daniel-weck,2010-02-27T14:46:26Z,11:32:54Z,daniel-weck
+,18,Check C# and Java sync,Java,closed,fixed,task,major,daniel-weck,2010-02-27T14:46:26Z,04:06:15Z,daniel-weck
+,19,Extract audio backend from Obi,CSharp,closed,fixed,task,major,daniel-weck,2010-02-27T14:46:26Z,04:08:47Z,daniel-weck
+,20,DTBook to XUK data model,CSharp,closed,fixed,task,major,daniel-weck,2010-02-27T14:46:26Z,04:09:39Z,daniel-weck
+,21,add/restore Project.saveXUK(XmlWriter) in the public API,N/A,closed,fixed,enhancement,critical,daniel-weck,2010-02-27T14:46:26Z,07:50:15Z,daniel-weck
+,22,Add missing XUK attributes for some of the Media types,CSharp,closed,duplicate,defect,critical,daniel-weck,2010-02-27T14:46:26Z,20:31:21Z,daniel-weck
+,23,Add missing XUK attributes for some of the Media types,CSharp,closed,fixed,defect,critical,daniel-weck,2010-02-27T14:46:26Z,20:31:38Z,daniel-weck
+,26,Add ProgressEvent/Action/Handler where needed,N/A,closed,fixed,enhancement,critical,daniel-weck,2010-02-27T14:46:26Z,07:47:15Z,daniel-weck
+,29,Revise the type specification method in XUK,N/A,closed,invalid,task,critical,daniel-weck,2010-02-27T14:46:26Z,08:14:23Z,daniel-weck
+,30,Make XML element names consistent in XUK,N/A,closed,fixed,enhancement,major,daniel-weck,2010-02-27T14:46:26Z,08:19:38Z,daniel-weck
+,32,Rename Trac wiki backup files,N/A,closed,fixed,task,minor,daniel-weck,2010-02-27T14:46:26Z,06:39:58Z,daniel-weck
+,33,Shared folder causes problems for Unit-Testing (VMWare Fusion),CSharp,closed,fixed,task,major,daniel-weck,2010-02-27T14:46:26Z,13:00:20Z,daniel-weck
+,34,"""error tolerance"" option for XukIn (XUK parsing)",CSharp,closed,invalid,enhancement,major,daniel-weck,2010-02-27T14:46:26Z,16:33:56Z,daniel-weck
+,36,Built-in export system to generate foreign filesets (i.e. DAISY),CSharp,closed,fixed,task,major,avneesh-singh,2010-02-27T14:46:26Z,20:01:37Z,daniel-weck
+,38,InvalidDataFormatException for PCM streams with different PCMFormatInfo,CSharp,closed,fixed,enhancement,major,avneesh-singh,2010-02-27T14:46:26Z,08:53:27Z,daniel-weck
+,40,Improve quality robustness and re-structure DAISY3 import,CSharp,closed,fixed,enhancement,major,chhavi-negi,2010-02-27T14:46:26Z,09:34:36Z,daniel-weck
+,41,DTBook OPF NCX import from ePub package (+XHTML),CSharp,closed,fixed,task,minor,chhavi-negi,2010-02-27T14:46:26Z,18:32:00Z,daniel-weck
+,42,DAISY import with built-in MP3 -> WAV conversion,CSharp,closed,fixed,task,minor,avneesh-singh,2010-02-27T14:46:26Z,20:06:25Z,daniel-weck
+,44,"rename/move import DTBook to ""DaisyToXuk""",CSharp,closed,fixed,task,major,daniel-weck,2010-02-27T14:46:26Z,07:53:41Z,daniel-weck
+,45,DAISY import: move from XmlDocument to XmlReader,CSharp,closed,invalid,enhancement,major,daniel-weck,2010-02-27T14:46:26Z,07:54:41Z,daniel-weck
+,47,import DTBook: should head by preserved (why not just body ?),CSharp,closed,duplicate,enhancement,minor,daniel-weck,2010-02-27T14:46:26Z,07:31:10Z,daniel-weck
+,48,import DTBook: should head by preserved (why not just body ?),CSharp,closed,invalid,enhancement,minor,daniel-weck,2010-02-27T14:46:26Z,07:31:20Z,daniel-weck
+,51,import DAISY/ePub: copy images and other dependent assets across to the XUK/Data folder,CSharp,closed,fixed,task,critical,chhavi-negi,2010-02-27T14:46:26Z,06:36:50Z,daniel-weck
+,52,avoid duplicated metadata entries when parsing content in XukImport,CSharp,closed,fixed,defect,major,rachana-singh,2010-02-27T14:46:26Z,08:15:15Z,daniel-weck
+,53,"DaisyToXuk: import images saved in ""data"" folder must be managed",CSharp,closed,fixed,defect,major,avneesh-singh,2010-02-27T14:46:26Z,12:32:17Z,daniel-weck
+,54,common class for *Managers,CSharp,closed,fixed,enhancement,major,daniel-weck,2010-02-27T14:46:26Z,22:54:56Z,daniel-weck
+,55,extract DTD assets from DaisyToXuk.dll into a separate DLL assembly,CSharp,closed,fixed,enhancement,major,daniel-weck,2010-02-27T14:46:26Z,11:15:39Z,daniel-weck
+,57,avoid redundant copies of binary streams in the Data folder,CSharp,closed,fixed,enhancement,major,daniel-weck,2010-02-27T14:46:26Z,20:11:21Z,daniel-weck
+,58,Restore the fast/slow playback functionality in the AudioPlayer class,CSharp,closed,fixed,task,minor,avneesh-singh,2010-02-27T14:46:26Z,21:31:17Z,daniel-weck
+,61,Publish Visitor Flatenned doesn't create WAV files for nested matched TreeNodes,CSharp,closed,fixed,enhancement,minor,daniel-weck,2010-02-27T14:46:26Z,05:46:01Z,daniel-weck
