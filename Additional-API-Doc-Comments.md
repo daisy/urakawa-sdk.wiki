@@ -1,4 +1,3 @@
-# Additional API-Doc Comments
 
 ## RootUri
 The Presentation.RootUri property is an absolute path against which any relative paths specified for that Presentation in the XUK document will be resolved.
