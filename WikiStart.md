@@ -97,8 +97,8 @@ _Extras_
 
 Some of our documentation is in 'transitional' stage. They have not been published in either of the above forms, and they need to be polished before release. Here they are, for reference only:
 
- * The ['missing' API doc](http://daisy.trac.cloudforge.com/urakawa-sdk/wiki)
- * Slightly obsolete [diagrams](http://daisy.trac.cloudforge.com/urakawa-sdk/wiki/Diagrams)
+ * The ['missing' API doc](https://github.com/daisy/urakawa-sdk/wiki/Additional-API-Doc-Comments)
+ * Slightly obsolete [diagrams](https://github.com/daisy/urakawa-sdk/wiki/Visual-Diagrams)
 
 ## About
 
